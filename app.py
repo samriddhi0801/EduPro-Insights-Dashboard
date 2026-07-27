@@ -88,7 +88,7 @@ Instructor Performance • Course Quality • Student Analytics
 # LOAD DATA
 # --------------------------------------------------
 
-FILE = "../EduPro Online Platform.xlsx"
+FILE = "EduPro Online Platform.xlsx"
 
 users = pd.read_excel(FILE, sheet_name="Users")
 
