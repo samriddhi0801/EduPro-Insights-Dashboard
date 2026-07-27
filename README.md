@@ -1,2 +1,23 @@
-# EduPro-Insights-Dashboard
-Interactive Streamlit dashboard for Instructor Performance and Course Quality Analysis using Python, Pandas and Plotly.
+# 🎓 EduPro Insights Dashboard
+
+## 📌 Overview
+An interactive Streamlit dashboard for analyzing instructor performance, course quality, student engagement, and revenue using Python, Pandas, and Plotly.
+
+## 🚀 Features
+- Interactive Dashboard
+- KPI Cards
+- Sidebar Filters
+- Teacher Performance Analysis
+- Course Category Analysis
+- Revenue Analytics
+- Download Filtered Data
+
+## 🛠️ Technologies Used
+- Python
+- Streamlit
+- Pandas
+- Plotly
+- OpenPyXL
+
+## 👩‍💻 Developed By
+Samriddhi Srivastava
